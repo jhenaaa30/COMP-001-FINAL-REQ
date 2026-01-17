@@ -1,0 +1,546 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #f4f6f8;
+  color: #333;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 30px;
+  background: #f56adb;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+}
+
+.container {
+  padding: 40px;
+}
+
+.profile-pic {
+  width: 180px;
+  height: 180px;
+  display: block;
+  margin: 0 auto 20px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid #f56adb; /* pink accent */
+  box-shadow: 0 0 15px rgba(245,106,219,0.4); /* soft glow */
+}
+.profile-pic {
+  border: 5px solid transparent;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #e20fdf, #ed5ce6, #f56adb);
+  padding: 4px; /* creates the gradient frame */
+}
+
+
+
+
+.skill-bar {
+  background: #e238cb;
+  height: 15px;
+  border-radius: 10px;
+}
+
+.bar {
+  height: 15px;
+  border-radius: 10px;
+}
+
+.html { width: 80%; background: #e67e22; }
+.css { width: 70%; background: #3498db; }
+.js { width: 60%; background: #f1c40f; }
+
+.lesson-card {
+  padding: 20px;
+  background: white;
+  margin-bottom: 15px;
+  transition: transform 0.3s;
+}
+
+.lesson-card:hover {
+  transform: scale(1.03);
+}
+
+input, textarea, button {
+  width: 100%;
+  margin-bottom: 10px;
+  padding: 10px;
+}
+
+button:hover {
+  background: #2c3e50;
+  color: white;
+}
+
+/* CONTACT PAGE STYLES - enhanced */
+.contact-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 80vh;
+}
+
+.contact-card {
+  background: #fff;
+  padding: 35px;
+  max-width: 450px;
+  width: 100%;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+  text-align: center;
+  border-top: 6px solid #f56adb; /* pink accent */
+  animation: fadeInUp 0.8s ease;
+}
+
+.contact-card h2 {
+  margin-bottom: 10px;
+  color: #f56adb;
+}
+
+.contact-subtitle {
+  font-size: 14px;
+  color: #666;
+  margin-bottom: 20px;
+}
+
+.contact-info {
+  margin-bottom: 20px;
+  font-size: 14px;
+  color: #333;
+}
+
+.input-group label {
+  font-size: 13px;
+  font-weight: bold;
+  display: block;
+  margin-bottom: 5px;
+  color: #f56adb;
+}
+
+.input-group input,
+.input-group textarea {
+  width: 100%;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  transition: border 0.3s, box-shadow 0.3s;
+  font-family: inherit;
+}
+
+.input-group input:focus,
+.input-group textarea:focus {
+  outline: none;
+  border-color: #f56adb;
+  box-shadow: 0 0 8px rgba(245,106,219,0.4);
+}
+
+.send-btn {
+  background: #f56adb;
+  color: white;
+  padding: 12px;
+  border: none;
+  border-radius: 25px;
+  width: 100%;
+  font-size: 15px;
+  cursor: pointer;
+  transition: transform 0.2s, background 0.3s;
+}
+
+.send-btn:hover {
+  background: #d94fbf;
+  transform: translateY(-2px);
+}
+
+/* Success Modal - flashy animation */
+.modal {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.5);
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.modal-content {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  text-align: center;
+  width: 90%;
+  max-width: 350px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+  animation: flashPop 0.6s ease;
+}
+
+.modal-content h3 {
+  margin-bottom: 10px;
+  color: #f56adb;
+}
+
+.modal-content button {
+  margin-top: 15px;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 20px;
+  background: #f56adb;
+  color: white;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.modal-content button:hover {
+  background: #d94fbf;
+}
+
+/* Animations */
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes flashPop {
+  0% { transform: scale(0.8); opacity: 0; background: #fff; }
+  50% { transform: scale(1.05); opacity: 1; background: #ffe6f7; }
+  100% { transform: scale(1); background: #fff; }
+}
+.flash { 
+  animation: flashPop 0.6s ease;
+}
+
+/* LESSON PAGE STYLES */
+.lesson-container {
+  padding: 40px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.lesson-container h1 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+  color: #f56adb; /* matches navbar accent */
+}
+
+.lesson-section {
+  background: white;
+  padding: 25px;
+  margin-bottom: 20px;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.lesson-section h2 {
+  font-size: 1.3rem;
+  margin-bottom: 12px;
+  color: #333;
+  border-left: 5px solid #f56adb;
+  padding-left: 10px;
+}
+
+.lesson-section ul {
+  margin: 0;
+  padding-left: 20px;
+}
+
+.lesson-section li {
+  margin: 6px 0;
+  line-height: 1.6;
+}
+
+/*Back button style */
+.back-btn {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 10px 18px;
+  background: #f56adb;
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
+  transition: background 0.3s;
+}
+
+.back-btn:hover {
+  background: #d94fbf;
+}
+
+/* LESSONS GALLERY PAGE STYLES */
+.lesson-gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+  margin-top: 30px;
+}
+
+.lesson-card {
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.lesson-card h3 {
+  margin-top: 0;
+  color: #f56adb; /* accent color same as navbar */
+}
+
+.lesson-card p {
+  font-size: 0.95rem;
+  color: #555;
+  margin: 10px 0 15px;
+}
+
+.lesson-card a {
+  display: inline-block;
+  padding: 8px 14px;
+  background: #f56adb;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  transition: background 0.3s ease;
+}
+
+.lesson-card a:hover {
+  background: #d94fbf;
+}
+
+.lesson-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+/* Page header for lessons */
+.page-header {
+  background: #f56adb;
+  color: white;
+  padding: 20px;
+  border-radius: 12px;
+  text-align: center;
+}
+
+
+.page-header h2 {
+  margin: 0;
+  font-size: 1.8rem;
+
+}
+
+/* Lesson gallery grid */
+.lesson-gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+/* FOOTER STYLES */
+footer {
+  background: #f56adb;   /* same accent color as navbar */
+  color: white;
+  text-align: center;
+  padding: 15px 0;
+  margin-top: 40px;
+}
+
+footer p {
+  margin: 0;
+  font-size: 0.9rem;
+}
+
+/* SKILLS PAGE STYLES */
+.skill {
+  margin-bottom: 20px;
+}
+
+.skill span {
+  font-weight: bold;
+  display: block;
+  margin-bottom: 8px;
+  color: #f56adb; /* accent pink */
+  font-size: 1.1rem;
+}
+
+
+/* Section headers */
+.container h2 {
+  text-align: center;
+  color: #f56adb;
+  margin-bottom: 25px;
+  font-size: 1.8rem;
+  position: relative;
+}
+
+.container h2::after {
+  content: "";
+  display: block;
+  width: 60px;
+  height: 4px;
+  background: #f56adb;
+  margin: 8px auto 0;
+  border-radius: 2px;
+}
+
+/* Soft skills list */
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+ul li {
+  background: #fff;
+  margin: 8px 0;
+  padding: 10px;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  transition: transform 0.3s;
+}
+
+ul li:hover {
+  transform: scale(1.05);
+  background: #ffe6f7;
+}
+
+/* Navbar links */
+.nav-links a {
+  color: rgb(236, 87, 204);
+  text-decoration: none;
+  padding: 8px 14px;
+  border-radius: 6px;
+  transition: background 0.3s, color 0.3s;
+}
+
+.nav-links a:hover {
+  background: rgb(217, 58, 199);
+  color: #f56adb; /* pink accent */
+}
+
+/* Tech skill bars */
+.skill-bar {
+  background: #ff29e2;
+  height: 24px;
+  border-radius: 12px;
+  overflow: hidden;
+  position: relative;
+}
+
+.bar {
+  height: 100%;
+  border-radius: 12px;
+  max-width: 0;
+  animation: fillBar 2s ease forwards;
+}
+
+/* Final widths for ranking */
+.html { background: linear-gradient(90deg, #ff7e5f, #feb47b); }
+.css  { background: linear-gradient(90deg, #6a11cb, #2575fc); }
+.cpp  { background: linear-gradient(90deg, #00c6ff, #0072ff); }
+.js   { background: linear-gradient(90deg, #f7971e, #ffd200); }
+
+@keyframes fillBar {
+  to { max-width: var(--target-width); }
+}
+
+
+/* Soft skills & hobbies */
+.skills-list li, .hobbies-list li {
+  background: #fff;
+  margin: 10px 0;
+  padding: 12px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  transition: transform 0.3s, background 0.3s;
+  font-size: 1rem;
+}
+
+.skills-list li:hover, .hobbies-list li:hover {
+  transform: scale(1.05);
+  background: #ffe6f7; /* soft pink highlight */
+}
+
+.page-header h2 {
+  font-size: 1.8rem;
+  margin: 0;
+  color: white;
+  visibility: visible;
+  display: block;
+  opacity: 1;
+}
+
+.hero {
+  background: linear-gradient(135deg, #ffe6f7, #f56adb);
+  padding: 60px 30px;
+  text-align: center;
+  border-radius: 20px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+.hero h1 {
+  font-size: 2.5rem;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.hero p {
+  font-size: 1.1rem;
+  color: #555;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.hero {
+  background: linear-gradient(135deg, #f56adb, #ffe6f7);
+  color: #333;
+}
+body {
+  background: #f4f6f8; /* keep rest plain */
+}
+
+.references {
+  background: #fff;
+  padding: 25px;
+  margin-top: 40px;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  font-family: inherit;
+  transition: transform 0.3s ease;
+}
+
+.references:hover {
+  transform: scale(1.02);
+}
+
+.references h3 {
+  color: #333;
+  font-size: 1.3rem;
+  margin-bottom: 12px;
+  padding-left: 12px;
+  border-left: 6px solid #f56adb; /* vertical pink bar */
+}
+
+
+.references ul {
+  list-style: none;
+  padding: 0;
+}
+
+.references li {
+  font-size: 0.95rem;
+  color: #555;
+  margin: 6px 0;
+  line-height: 1.6;
+}
